@@ -1,5 +1,5 @@
 Makettplaat - plaat, millele saab ehitada.
-<img src="https://github.com/user-attachments/assets/5ffddb80-6b20-41e4-95b7-a5cee0f14b3a" width="400">
+<img src="https://github.com/user-attachments/assets/5ffddb80-6b20-41e4-95b7-a5cee0f14b3a" width=270 height=300>
 
 Kondensaatorid - hoiavad ja annavad elektrienergiat vooluringis.
 <img src="https://github.com/user-attachments/assets/f7a03b3c-2e3e-4dfb-9bfa-3ed4b5844fb5" width=270 height=300>
