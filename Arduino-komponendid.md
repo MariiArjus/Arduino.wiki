@@ -6,7 +6,7 @@ Kondensaatorid - hoiavad ja annavad elektrienergiat vooluringis.
 
 <img src="https://github.com/user-attachments/assets/f7a03b3c-2e3e-4dfb-9bfa-3ed4b5844fb5" width=270 height=300>
 
-Arduino Uno - nagu arvuti, millega ei saa suhelda.
+Arduino Uno - arvutiplaat millega saab asju tööle panna.
 
 <img src="https://github.com/user-attachments/assets/434770e6-d644-4ef9-b611-e6b7c22ae1de" width=270 height=300>
 
