@@ -83,3 +83,8 @@ Transistor - kontrollib suure pingega komponente.
 Optron - saadab signaali valgusega, hoides voolud lahus.
 
 <img src="https://github.com/user-attachments/assets/43226947-6c95-4449-9f9f-2ba17b22a7a1" width=270 height=300>
+
+Minu esimene jootmise töö 
+
+<img src="https://github.com/user-attachments/assets/80712bde-c7dc-456c-a25a-f923124c6f86" width=270 height=300>
+
