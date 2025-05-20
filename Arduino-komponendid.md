@@ -5,6 +5,7 @@ Makettplaat - plaat, millele saab ehitada.
 Kondensaatorid - hoiavad ja annavad elektrienergiat vooluringis.
 
 <img src="https://github.com/user-attachments/assets/f7a03b3c-2e3e-4dfb-9bfa-3ed4b5844fb5" width=270 height=300>
+<img src="https://github.com/user-attachments/assets/59c6755e-1d95-4f09-897b-454d4c303dbb" width=270 height=300>
 
 Arduino Uno - arvutiplaat millega saab asju tööle panna.
 
